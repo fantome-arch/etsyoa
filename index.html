@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Etsy OAuth Redirect</title>
+    <style>
+        body {
+            font: 16px system-ui;
+            display: grid;
+            place-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            padding: 16px 20px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">Finishing OAuth… you can close this tab after a second.</div>
+    <!-- No scripts needed here. The extension's content script runs on this page
+         and will read ?code&state then send it to the service worker. -->
+</body>
+
+</html>
